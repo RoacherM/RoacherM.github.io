@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yue Wang (Byron Wayne)</title>
+  <meta name="description" content="Yue Wang (Byron Wayne) — Researcher and Engineer working on Multimodal Agents, Evaluation Engineering, and Self-Improving Agent Systems at Formless.">
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --ink: #1e1c19;
+      --ink-secondary: #5c564e;
+      --ink-tertiary: #857e74;
+      --line: #e2ddd3;
+      --line-strong: #cbc4b6;
+      --accent: #2c4a63;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 64px 24px 88px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(44, 74, 99, 0.28);
+      transition: border-color 0.15s ease;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .alias {
+      font-weight: 400;
+      color: var(--ink-secondary);
+      font-size: 1.2rem;
+      margin-left: 6px;
+    }
+
+    .role {
+      margin-top: 6px;
+      color: var(--ink-secondary);
+      font-size: 0.98rem;
+    }
+
+    .contact {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    .contact span.sep {
+      color: var(--line-strong);
+    }
+
+    .bio {
+      margin-top: 22px;
+      color: var(--ink);
+      max-width: 66ch;
+    }
+
+    section {
+      margin-top: 36px;
+    }
+
+    h2 {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-tertiary);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    .period {
+      font-variant-numeric: tabular-nums;
+      font-size: 0.87rem;
+      color: var(--ink-tertiary);
+      white-space: nowrap;
+    }
+
+    .item-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 12px;
+      align-items: baseline;
+    }
+
+    .item-title {
+      font-weight: 550;
+      color: var(--ink);
+    }
+
+    .item-org {
+      font-weight: 500;
+    }
+
+    .item-loc {
+      font-size: 0.85rem;
+      color: var(--ink-tertiary);
+    }
+
+    .item-desc {
+      margin-top: 3px;
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+    }
+
+    .interests-list {
+      list-style: none;
+    }
+
+    .interests-list li {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.95rem;
+    }
+
+    .interests-list li:last-child {
+      border-bottom: none;
+    }
+
+    .interests-list strong {
+      font-weight: 550;
+      color: var(--ink);
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--ink-tertiary);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 40px 18px 64px;
+      }
+
+      .row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Yue Wang <span class="alias">(Byron Wayne)</span></h1>
+    <p class="role">Multimodal &amp; Agent Researcher · Formless · Shanghai, China</p>
+    <div class="contact">
+      <span>Email: <a href="mailto:byronwayne@formless.com.ai">byronwayne@formless.com.ai</a></span>
+      <span>Alt: <a href="mailto:byronvon94@gmail.com">byronvon94@gmail.com</a></span>
+      <span>GitHub: <a href="https://github.com/RoacherM" rel="me">github.com/RoacherM</a></span>
+    </div>
+    <p class="bio">
+      I build and evaluate multimodal AI agents and self-improving agent harnesses. My work focuses on turning stochastic foundation model outputs into measurable, reliable signals for long-horizon video creation, multimodal understanding, and automated prompt/skill evolution.
+    </p>
+  </header>
+
+  <section aria-labelledby="interests">
+    <h2 id="interests">Research Interests</h2>
+    <ul class="interests-list">
+      <li><strong>Self-Improving Agent Systems</strong> — Recursive self-improvement (RSI) loops, prompt and skill co-evolution, sandboxed agent harnesses, and leakage-free evaluation gates.</li>
+      <li><strong>Multimodal Content Creation &amp; Video Understanding</strong> — Agentic video editing, vision-language temporal grounding, narrative planning, and audio-visual synthesis.</li>
+      <li><strong>Evaluation Engineering &amp; Reliability</strong> — Rubric calibration, variance-aware VLM/LLM-as-a-Judge, defect detection, and closed-loop auto-labeling.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Career History</h2>
+    <div class="list">
+      <div class="row">
+        <div class="period">2026 – Present</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">Multimodal &amp; Agent Researcher · <span class="item-org">Formless</span></span>
+            <span class="item-loc">Shanghai, China</span>
+          </div>
+          <p class="item-desc">Agentic video creation systems, self-improving agent training loops, and multimodal evaluation infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="period">2025 – 2026</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">Senior Multimodal Algorithm Engineer · <span class="item-org">37 Interactive Entertainment</span></span>
+            <span class="item-loc">Guangzhou, China</span>
+          </div>
+          <p class="item-desc">Architected the Motus video-editing agent, VLM defect detection pipelines, and closed-loop multimodal auto-labeling systems.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="period">2023 – 2025</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">Senior NLP Algorithm Engineer · <span class="item-org">Transwarp</span></span>
+            <span class="item-loc">Shanghai, China</span>
+          </div>
+          <p class="item-desc">Enterprise Agent Builder, ReAct code-interpreter sandboxes, multi-stage document workflows, and RAG / Text2SQL systems.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="period">2021 – 2023</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">NLP Algorithm Engineer · <span class="item-org">AIRudder</span></span>
+            <span class="item-loc">Shanghai, China</span>
+          </div>
+          <p class="item-desc">Multilingual dialogue understanding, span-level evidence extraction, contrastive representation learning, and low-latency model distillation.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="period">2020 – 2021</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">R&amp;D Engineer · <span class="item-org">CreditX (Credit AI)</span></span>
+            <span class="item-loc">Shanghai, China</span>
+          </div>
+          <p class="item-desc">Financial document layout parsing, structured information extraction, and dense retrieval / cross-encoder reranking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <div class="list">
+      <div class="row">
+        <div class="period">2017 – 2020</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">M.Eng. in Information and Communication Engineering</span>
+            <span class="item-loc">Shanghai, China</span>
+          </div>
+          <p class="item-desc">First Research Institute of Telecommunications Technology (FRITT)</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="period">2013 – 2017</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">B.Eng. in Measurement and Control Technology and Instrumentation</span>
+            <span class="item-loc">Changchun, China</span>
+          </div>
+          <p class="item-desc">College of Instrumentation and Electrical Engineering, Jilin University</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="systems">
+    <h2 id="systems">Selected Research &amp; Systems</h2>
+    <div class="list">
+      <div class="row">
+        <div class="period">2026</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">Sandboxed RSI &amp; Agent Evolution Harness</span>
+          </div>
+          <p class="item-desc">Multi-role iterative optimization framework evolving agent prompts, skills, and workflows under strict data-split and network-egress isolation.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="period">2025 – 2026</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">StoryForge &amp; Motus Multimodal Video Agents</span>
+          </div>
+          <p class="item-desc">Agent-centric video creation and editing systems decoupling editorial planning, VLM evidence verification, and deterministic media execution.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="period">2026</div>
+        <div>
+          <div class="item-head">
+            <span class="item-title">Harness-Dojo Evaluation Suite</span>
+          </div>
+          <p class="item-desc">Containerized benchmark matrix evaluating SDK and CLI agent runtimes across reasoning, data analysis, and tool-use tasks with unified trace accounting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Yue Wang (Byron Wayne)</span>
+    <span>Updated December 2026</span>
+  </footer>
+</body>
+</html>
